@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Pool Risk Scout — live demo brief</title>
+<style>
+ body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#17202a}
+ .card{border:1px solid #d5dbdb;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0}
+ .badge{color:#fff;border-radius:6px;padding:.15rem .5rem;font-size:.85rem;vertical-align:middle}
+ code{word-break:break-all} .addr{color:#555} footer{color:#555;font-size:.9rem;margin-top:2rem}
+ pre{background:#f4f6f7;padding:1rem;border-radius:8px;overflow-x:auto}
+</style></head><body>
+<h1>Solana Pool Risk Scout</h1>
+<p>A read-only agent that screens Solana DEX pools (trending + newly created)
+with transparent risk rules and writes a short brief. Every figure comes from
+the API response and links back to the pool so you can verify it.
+No wallet, no signing, no trading.</p>
+<p><strong>Brief generated:</strong> 2026-12-15T04:44:33.878465+00:00 ·
+<strong>Pools scanned:</strong> 40 ·
+<strong>SOL/USD:</strong> $55 ·
+<strong>Data source:</strong> CoinGecko API + GeckoTerminal API (CoinGecko onchain data)</p>
+<p>Risk score 0–100 (thin liquidity, pool age, extreme moves, sell-heavy flow,
+volume/reserve ratio). <strong>AVOID</strong> ≥ 50, <strong>CAUTION</strong> ≥ 25,
+otherwise <strong>WATCH</strong>. Highest risk first.</p>
+
+    <article class="card">
+      <h2><span class="badge" style="background:#c0392b">AVOID · 90/100</span>
+      frkstark / SOL <small>(pump-fun, new)</small></h2>
+      <p class="addr">Pool <code>HKt87PsHcJPtt7jndRSc8UJNDEPf82mfRBn3oJqBgtq1</code> (Solana) ·
+        <a href="https://www.geckoterminal.com/solana/pools/HKt87PsHcJPtt7jndRSc8UJNDEPf82mfRBn3oJqBgtq1">GeckoTerminal</a> · <a href="https://solscan.io/account/HKt87PsHcJPtt7jndRSc8UJNDEPf82mfRBn3oJqBgtq1">Solscan</a></p>
+      <p>Reserve $796 · 24h volume $119 ·
+         FDV $883 · 24h change -87.3% · Pool age 0.0 days</p>
+      <ul><li>very thin liquidity (reserve $796)</li><li>pool only 1 minute old</li><li>extreme 1h move (-87%)</li><li>sell-heavy flow (24h buys 8 vs sells 13)</li></ul>
+    </article>
+    <article class="card">
+      <h2><span class="badge" style="background:#c0392b">AVOID · 90/100</span>
+      CHIMP / SOL <small>(pump-fun, new)</small></h2>
+      <p class="addr">Pool <code>3WvfnzjeELDG1KJ78YmmaWCetUPHaeE5ud6Pv2DwoFrH</code> (Solana) ·
+        <a href="https://www.geckoterminal.com/solana/pools/3WvfnzjeELDG1KJ78YmmaWCetUPHaeE5ud6Pv2DwoFrH">GeckoTerminal</a> · <a href="https://solscan.io/account/3WvfnzjeELDG1KJ78YmmaWCetUPHaeE5ud6Pv2DwoFrH">Solscan</a></p>
+      <p>Reserve $13 · 24h volume $279 ·
+         FDV $24 · 24h change -99.2% · Pool age 0.0 days</p>
+      <ul><li>very thin liquidity (reserve $13)</li><li>pool only 1 minute old</li><li>extreme 1h move (-99%)</li><li>volume/reserve ratio 21x (possible wash activity)</li></ul>
+    </article>
+    <article class="card">
+      <h2><span class="badge" style="background:#c0392b">AVOID · 80/100</span>
+      sol / SOL <small>(pump-fun, new)</small></h2>
+      <p class="addr">Pool <code>CZipBWx4NWB7tutWoggqiNJ3cDLnAUNbzhe1oxoi7J2Q</code> (Solana) ·
+        <a href="https://www.geckoterminal.com/solana/pools/CZipBWx4NWB7tutWoggqiNJ3cDLnAUNbzhe1oxoi7J2Q">GeckoTerminal</a> · <a href="https://solscan.io/account/CZipBWx4NWB7tutWoggqiNJ3cDLnAUNbzhe1oxoi7J2Q">Solscan</a></p>
+      <p>Reserve $884 · 24h volume $19 ·
+         FDV $2,229 · 24h change -28.4% · Pool age 0.0 days</p>
+      <ul><li>very thin liquidity (reserve $884)</li><li>pool only 1 minute old</li><li>sell-heavy flow (24h buys 3 vs sells 7)</li></ul>
+    </article>
+    <article class="card">
+      <h2><span class="badge" style="background:#c0392b">AVOID · 80/100</span>
+      JEWSDAY / MRVL <small>(pump-fun, new)</small></h2>
+      <p class="addr">Pool <code>HKiHC8mbNoeGMQboTxttK8bwNwNz3qrxmPyfXD5aiwsq</code> (Solana) ·
+        <a href="https://www.geckoterminal.com/solana/pools/HKiHC8mbNoeGMQboTxttK8bwNwNz3qrxmPyfXD5aiwsq">GeckoTerminal</a> · <a href="https://solscan.io/account/HKiHC8mbNoeGMQboTxttK8bwNwNz3qrxmPyfXD5aiwsq">Solscan</a></p>
+      <p>Reserve $3,390 · 24h volume $1,337 ·
+         FDV $3,735 · 24h change -0.7% · Pool age 0.0 days</p>
+      <ul><li>very thin liquidity (reserve $3,390)</li><li>pool only 1 minute old</li><li>sell-heavy flow (24h buys 8 vs sells 30)</li></ul>
+    </article>
+    <article class="card">
+      <h2><span class="badge" style="background:#c0392b">AVOID · 80/100</span>
+      ANGEL / SOL <small>(pump-fun, new)</small></h2>
+      <p class="addr">Pool <code>4CKoBXjRRUnAAo2TmKyuvnEF1GrHrSuzQ3TXJMT5gpjb</code> (Solana) ·
+        <a href="https://www.geckoterminal.com/solana/pools/4CKoBXjRRUnAAo2TmKyuvnEF1GrHrSuzQ3TXJMT5gpjb">GeckoTerminal</a> · <a href="https://solscan.io/account/4CKoBXjRRUnAAo2TmKyuvnEF1GrHrSuzQ3TXJMT5gpjb">Solscan</a></p>
+      <p>Reserve $846 · 24h volume $9 ·
+         FDV $1,590 · 24h change -48.9% · Pool age 0.0 days</p>
+      <ul><li>very thin liquidity (reserve $846)</li><li>pool only 1 minute old</li><li>sell-heavy flow (24h buys 2 vs sells 4)</li></ul>
+    </article>
+    <article class="card">
+      <h2><span class="badge" style="background:#c0392b">AVOID · 75/100</span>
+      ORDYNALS / SOL <small>(meteora-damm-v2, trending)</small></h2>
+      <p class="addr">Pool <code>F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11</code> (Solana) ·
+        <a href="https://www.geckoterminal.com/solana/pools/F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11">GeckoTerminal</a> · <a href="https://solscan.io/account/F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11">Solscan</a></p>
+      <p>Reserve $21,758 · 24h volume $1,416,681 ·
+         FDV $115,009 · 24h change +359.2% · Pool age 0.6 days</p>
+      <ul><li>thin liquidity (reserve $21,758)</li><li>pool only 15.3h old</li><li>extreme 24h move (+359%)</li><li>volume/reserve ratio 65x (possible wash activity)</li></ul>
+    </article>
+    <article class="card">
+      <h2><span class="badge" style="background:#c0392b">AVOID · 70/100</span>
+      Inscribe / SOL <small>(pumpswap, trending)</small></h2>
+      <p class="addr">Pool <code>CxrtoiaJSfZTzMHh41VkjprgYZFhegiiJ4chCEdXYP7q</code> (Solana) ·
+        <a href="https://www.geckoterminal.com/solana/pools/CxrtoiaJSfZTzMHh41VkjprgYZFhegiiJ4chCEdXYP7q">GeckoTerminal</a> · <a href="https://solscan.io/account/CxrtoiaJSfZTzMHh41VkjprgYZFhegiiJ4chCEdXYP7q">Solscan</a></p>
+      <p>Reserve $6,269 · 24h volume $1,339,160 ·
+         FDV $10,530 · 24h change -46.0% · Pool age 0.7 days</p>
+      <ul><li>very thin liquidity (reserve $6,269)</li><li>pool only 16.5h old</li><li>volume/reserve ratio 214x (possible wash activity)</li></ul>
+    </article>
+    <article class="card">
+      <h2><span class="badge" style="background:#c0392b">AVOID · 55/100</span>
+      BDOG / WBTC <small>(pumpswap, trending)</small></h2>
+      <p class="addr">Pool <code>37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B</code> (Solana) ·
+        <a href="https://www.geckoterminal.com/solana/pools/37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B">GeckoTerminal</a> · <a href="https://solscan.io/account/37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B">Solscan</a></p>
+      <p>Reserve $33,810 · 24h volume $1,525,469 ·
+         FDV $141,640 · 24h change +172.0% · Pool age 0.6 days</p>
+      <ul><li>thin liquidity (reserve $33,810)</li><li>pool only 13.4h old</li><li>volume/reserve ratio 45x (possible wash activity)</li></ul>
+    </article>
+    <article class="card">
+      <h2><span class="badge" style="background:#d4850a">CAUTION · 48/100</span>
+      Vibed / GLDx <small>(pumpswap, trending)</small></h2>
+      <p class="addr">Pool <code>7QGTzqKL5R8F1z8iiN9YgCPBfv6pMxP8SxF74y5Sj3Xf</code> (Solana) ·
+        <a href="https://www.geckoterminal.com/solana/pools/7QGTzqKL5R8F1z8iiN9YgCPBfv6pMxP8SxF74y5Sj3Xf">GeckoTerminal</a> · <a href="https://solscan.io/account/7QGTzqKL5R8F1z8iiN9YgCPBfv6pMxP8SxF74y5Sj3Xf">Solscan</a></p>
+      <p>Reserve $47,139 · 24h volume $344,052 ·
+         FDV $263,885 · 24h change +334.4% · Pool age 1.6 days</p>
+      <ul><li>thin liquidity (reserve $47,139)</li><li>pool under a week old (1.6 days)</li><li>extreme 24h move (+334%)</li></ul>
+    </article>
+    <article class="card">
+      <h2><span class="badge" style="background:#d4850a">CAUTION · 43/100</span>
+      WEIGHTS / SOL <small>(pumpswap, trending)</small></h2>
+      <p class="addr">Pool <code>54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs</code> (Solana) ·
+        <a href="https://www.geckoterminal.com/solana/pools/54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs">GeckoTerminal</a> · <a href="https://solscan.io/account/54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs">Solscan</a></p>
+      <p>Reserve $31,664 · 24h volume $2,930,279 ·
+         FDV $163,602 · 24h change -40.9% · Pool age 1.1 days</p>
+      <ul><li>thin liquidity (reserve $31,664)</li><li>pool under a week old (1.1 days)</li><li>volume/reserve ratio 93x (possible wash activity)</li></ul>
+    </article>
+<h2>Run it yourself ($0, no API key needed)</h2>
+<pre>git clone https://github.com/waxyao/solana-pool-risk-scout.git
+cd solana-pool-risk-scout
+python3 agent.py            # Markdown brief to stdout
+python3 agent.py --json     # machine-readable brief
+python3 agent.py --html docs/index.html   # regenerate this page</pre>
+<p>Optional: set <code>COINGECKO_DEMO_API_KEY</code> (free Demo plan) or
+<code>COINGECKO_API_KEY</code> (Analyst/Lite) and the agent uses the CoinGecko
+API onchain endpoints directly; without a key it falls back to the free,
+keyless GeckoTerminal API.</p>
+<footer>On-chain data powered by <a href="https://www.coingecko.com">CoinGecko</a> /
+<a href="https://www.geckoterminal.com">GeckoTerminal</a>.
+Read-only research, not financial advice.</footer>
+</body></html>
